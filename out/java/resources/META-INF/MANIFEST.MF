@@ -1,0 +1,43 @@
+Manifest-Version: 1.0
+Built-By: Signflinger
+Created-By: Android Gradle 8.0.2
+
+Name: AndroidManifest.xml
+SHA-256-Digest: eR18o27dcqxrdUfM5jx7DWAXvUpzEqkDztqfotqS8yU=
+
+Name: assets/Pe-icon-7-stroke.ttf
+SHA-256-Digest: mWIN7RxNYSd2MEIhRuJIixr675vi3Akk/z914uzXGCA=
+
+Name: assets/font.ttf
+SHA-256-Digest: IukUYYurqeu25GMDv0L3mrPsx0Xb/WPpaz/d4gArIpg=
+
+Name: assets/fonts/Blenda Script.otf
+SHA-256-Digest: K60w2sBJXpM3pzN56Cc/7CfGCJEw5LOoy4eaRwoYVvo=
+
+Name: assets/fonts/happy-times-at-the-ikob.otf
+SHA-256-Digest: O730WZfT7Hy3JmOe27qYEczUdKp11JHQp+ErPXkoUHA=
+
+Name: assets/script.jfif
+SHA-256-Digest: d6E6u1y1gCa1um5F7qQYodZQMdEo0GWLAtoArDvAirE=
+
+Name: classes.dex
+SHA-256-Digest: 3vmFc7TC9R2gODVDdeqfSl9b0m23ZDExHZkpYl1yGwA=
+
+Name: lib/arm64-v8a/libRIVERMOD.so
+SHA-256-Digest: 99e6SC8Yj5NZc2XIUz2jkN7Z7DVjXmJZ4d2MIgbKLUc=
+
+Name: lib/arm64-v8a/libRIVERXE.so
+SHA-256-Digest: j3Hhzt9p8MSzZfBrNsiszj2W9taDKviIJXTuBOgne04=
+
+Name: lib/arm64-v8a/libinject.so
+SHA-256-Digest: ToIL7Po3k1ruSdwgIHCX7JP1zQt7sinnmXLpBkdagBM=
+
+Name: res/drawable/RiverMod.png
+SHA-256-Digest: B1PDiA5LOLIvbhkiR2Ac6ewF37VrADnU3zmCjYxAoRE=
+
+Name: res/layout/activity_main.xml
+SHA-256-Digest: kaM1tRE6L1m+DWh9Bl/9i1mx1GfqdtOD/v94Xbt0NLg=
+
+Name: resources.arsc
+SHA-256-Digest: X1Y7HIUQWzgfNz3jRmkuVmCWc00o81S8os8LVNbGyAY=
+

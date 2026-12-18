@@ -1,0 +1,846 @@
+/system/bin/linker64
+Android
+r23b
+7779620
+__cxa_atexit
+__libc_init
+atoi
+puts
+__errno
+__stack_chk_fail
+__vsnprintf_chk
+__vsprintf_chk
+access
+calloc
+clock_gettime
+dlclose
+dlerror
+dlopen
+dlsym
+fclose
+fgets
+fopen
+free
+getpid
+kill
+malloc
+memcpy
+memset
+ptrace
+strcmp
+strlen
+strstr
+strtoul
+usleep
+waitpid
+dl_iterate_phdr
+posix_memalign
+memchr
+memmove
+__strlen_chk
+pthread_cond_broadcast
+pthread_cond_wait
+pthread_mutex_lock
+pthread_mutex_unlock
+syscall
+__sF
+abort
+android_set_abort_message
+closelog
+fputc
+openlog
+syslog
+vasprintf
+vfprintf
+__memmove_chk
+realloc
+pthread_getspecific
+pthread_key_create
+pthread_once
+pthread_setspecific
+fflush
+fprintf
+fwrite
+pthread_rwlock_rdlock
+pthread_rwlock_unlock
+pthread_rwlock_wrlock
+libdl.so
+LIBC
+libc.so
+liblog.so
+libm.so
+__cxa_guard_release
+covariant return thunk to 
+operator^=
+operator<=
+unknown pointer encoding
+unsupported restore location for float register
+decltype(
+typeid (
+operator>>=
+operator<=>
+long
+char32_t
+libunwind: malformed DW_CFA_register DWARF unwind, reg2 too big
+libunwind: malformed DW_CFA_val_offset_sf DWARF unwind, reg too big
+libcs.so
+throw
+wchar_t
+operator~
+operator"" 
+std::basic_string
+decltype(auto)
+terminating with %s exception of type %s
+const_cast
+unsigned __int128
+operator delete
+operator>=
+unwind_phase2
+unsupported arm64 register
+libunwind: malformed DW_CFA_def_cfa DWARF unwind, reg too big
+getSLEB128
+getSavedRegister
+typeinfo name for 
+operator new
+ [enable_if:
+std::nullptr_t
+objc_object
+getEncodedP
+fail
+typeinfo for 
+reference temporary for 
+unsigned char
+operator&=
+operator*=
+std::basic_string<char, std::char_traits<char>, std::allocator<char> >
+getSavedFloatRegister
+operator delete[]
+std::string
+auto
+unsigned short
+false
+%LaL
+operator/
+operator|
+libunwind: malformed DW_CFA_val_offset DWARF unwind, reg (%lu) out of range
+FDE has zero length
+FDE is really a CIE
+operator&
+operator%
+operator>>
+libunwind: malformed DW_CFA_same_value DWARF unwind, reg too big
+DW_EH_PE_aligned pointer encoding not supported
+truncated sleb128 expression
+terminate_handler unexpectedly returned
+signed char
+sizeof...(
+basic_ostream
+std::ostream
+std::iostream
+long long
+noexcept(
+unsupported restore location for register
+__cxa_guard_acquire detected recursive initialization
+operator new[]
+operator!
+std::basic_ostream<char, std::char_traits<char> >
+__float128
+char16_t
+during phase1 personality function said it would stop here, but now in phase2 it did not stop here
+libunwind: malformed DW_CFA_GNU_negative_offset_extended DWARF unwind, reg too big
+/proc/%d/maps
+typename 
+operator()
+operator>
+operator[]
+operator->
+unsigned long
+setRegister
+libunwind: malformed DW_CFA_offset_extended DWARF unwind, reg too big
+> typename 
+(anonymous namespace)
+operator==
+ complex
+CIE version is not 1 or 3
+%s failed to broadcast
+vtable for 
+VTT for 
+alignof (
+noexcept (
+char
+operator<
+operator->*
+unsigned int
+DW_EH_PE_funcrel pointer encoding not supported
+libunwind: Unsupported .eh_frame_hdr version
+__cxa_guard_acquire
+libc++abi
+dynamic_cast
+short
+string
+ostream
+long double
+unexpected
+guard variable for 
+true
+operator?
+libunwind: %s - %s
+virtual thunk to 
+operator*
+operator||
+istream
+char8_t
+DW_OP_deref_size with bad size
+Unknown DWARF encoding for search table.
+unexpected_handler unexpectedly returned
+construction vtable for 
+__int128
+template<
+operator<<
+operator+
+operator+=
+operator++
+string literal
+unsigned long long
+ imaginary
+libunwind: malformed DW_CFA_expression DWARF unwind, reg too big
+operator=
+operator/=
+bool
+evaluateExpression
+operator^
+ restrict
+decimal64
+libunwind: malformed DW_CFA_undefined DWARF unwind, reg too big
+terminating with %s exception of type %s: %s
+non-virtual thunk to 
+std::basic_istream<char, std::char_traits<char> >
+iostream
+pixel vector[
+union
+_Unwind_Resume() can't return
+libunwind: malformed DW_CFA_register DWARF unwind, reg too big
+yptn
+operator%=
+DW_OP_fbreg not implemented
+terminating with %s foreign exception
+uncaught
+operator--
+operator|=
+std::basic_iostream<char, std::char_traits<char> >
+_Unwind_Resume
+libunwind: malformed DW_CFA_def_cfa_sf DWARF unwind, reg too big
+'block-literal'
+operator-
+basic_istream
+std::istream
+double
+%s failed to acquire mutex
+invocation function for block in 
+static_cast
+sizeof... (
+operator-=
+libunwind: malformed DW_CFA_offset_extended_sf DWARF unwind, reg too big
+getULEB128
+malformed uleb128 expression
+DWARF opcode not implemented
+%s failed to release mutex
+nullptr
+operator<<=
+::operator 
+enum
+libunwind: malformed DW_CFA_val_expression DWARF unwind, reg too big
+terminating
+reinterpret_cast
+DW_EH_PE_textrel pointer encoding not supported
+truncated uleb128 expression
+operator 
+basic_string
+void
+float
+decimal128
+libunwind: malformed DW_CFA_restore_extended DWARF unwind, reg too big
+getTableEntrySize
+operator&&
+decimal32
+CIE ID is not zero
+thread-local wrapper routine for 
+thread-local initialization routine for 
+sizeof (
+operator!=
+__uuidof(
+std::allocator
+allocator
+struct
+libunwind: malformed DW_CFA_def_cfa_register DWARF unwind, reg too big
+Can't binary search on variable length encoded data.
+terminate_handler unexpectedly threw an exception
+operator,
+decimal16
+noexcept
+getRegister
+DW_EH_PE_datarel is invalid with a datarelBase of 0
+unknown register
+basic_iostream
+ volatile
+std::bad_exception
+DW_OP_piece not implemented
+O^KV
+O@J\AGJ
+\[@ZGCK
+LGA@GM
+BGLM
+LGA@GM
+BGLM
+]W]ZKC
+BGLM
+O^KV
+O@J\AGJ
+\[@ZGCK
+LGA@GM
+BGLJB
+LGA@GM
+BGLJB
+]W]ZKC
+BGLJB
+O^KV
+O@J\AGJ
+\[@ZGCK
+BG@EK\
+LGA@GM
+BG@EK\
+]W]ZKC
+BG@EK\
+.JBA^K@.qt`
+O@J\AGJ
+o@J\AGJ|[@ZGCK
+CdOXOxck.
+]W]ZKC
+BGLO@J\AGJq\[@ZGCK
+]A.a@g@DKMZ.
+dddd
+ddddddddd1W
+$-N12_GLOBAL__N_116itanium_demangle11SpecialNameE
+N12_GLOBAL__N_116itanium_demangle4NodeE
+N12_GLOBAL__N_116itanium_demangle21CtorVtableSpecialNameE
+N12_GLOBAL__N_116itanium_demangle8NameTypeE
+N12_GLOBAL__N_116itanium_demangle10NestedNameE
+N12_GLOBAL__N_116itanium_demangle24ForwardTemplateReferenceE
+N12_GLOBAL__N_116itanium_demangle14IntegerLiteralE
+N12_GLOBAL__N_116itanium_demangle8BoolExprE
+N12_GLOBAL__N_116itanium_demangle16FloatLiteralImplIfEE
+N12_GLOBAL__N_116itanium_demangle16FloatLiteralImplIdEE
+N12_GLOBAL__N_116itanium_demangle16FloatLiteralImplIeEE
+N12_GLOBAL__N_116itanium_demangle13StringLiteralE
+N12_GLOBAL__N_116itanium_demangle15UnnamedTypeNameE
+N12_GLOBAL__N_116itanium_demangle26SyntheticTemplateParamNameE
+N12_GLOBAL__N_116itanium_demangle21TypeTemplateParamDeclE
+N12_GLOBAL__N_116itanium_demangle24NonTypeTemplateParamDeclE
+N12_GLOBAL__N_116itanium_demangle25TemplateTemplateParamDeclE
+N12_GLOBAL__N_116itanium_demangle21TemplateParamPackDeclE
+N12_GLOBAL__N_116itanium_demangle15ClosureTypeNameE
+N12_GLOBAL__N_116itanium_demangle10LambdaExprE
+N12_GLOBAL__N_116itanium_demangle15IntegerCastExprE
+N12_GLOBAL__N_116itanium_demangle13FunctionParamE
+N12_GLOBAL__N_116itanium_demangle8FoldExprE
+N12_GLOBAL__N_116itanium_demangle22ParameterPackExpansionE
+N12_GLOBAL__N_116itanium_demangle10BinaryExprE
+N12_GLOBAL__N_116itanium_demangle10PrefixExprE
+N12_GLOBAL__N_116itanium_demangle8CastExprE
+N12_GLOBAL__N_116itanium_demangle8CallExprE
+N12_GLOBAL__N_116itanium_demangle14ConversionExprE
+N12_GLOBAL__N_116itanium_demangle10DeleteExprE
+N12_GLOBAL__N_116itanium_demangle13QualifiedNameE
+N12_GLOBAL__N_116itanium_demangle8DtorNameE
+N12_GLOBAL__N_116itanium_demangle22ConversionOperatorTypeE
+N12_GLOBAL__N_116itanium_demangle15LiteralOperatorE
+N12_GLOBAL__N_116itanium_demangle19GlobalQualifiedNameE
+N12_GLOBAL__N_116itanium_demangle10MemberExprE
+N12_GLOBAL__N_116itanium_demangle18ArraySubscriptExprE
+N12_GLOBAL__N_116itanium_demangle10BracedExprE
+N12_GLOBAL__N_116itanium_demangle15BracedRangeExprE
+N12_GLOBAL__N_116itanium_demangle12InitListExprE
+N12_GLOBAL__N_116itanium_demangle11PostfixExprE
+N12_GLOBAL__N_116itanium_demangle7NewExprE
+N12_GLOBAL__N_116itanium_demangle13EnclosingExprE
+N12_GLOBAL__N_116itanium_demangle15ConditionalExprE
+N12_GLOBAL__N_116itanium_demangle19SizeofParamPackExprE
+N12_GLOBAL__N_116itanium_demangle13NodeArrayNodeE
+N12_GLOBAL__N_116itanium_demangle9ThrowExprE
+N12_GLOBAL__N_116itanium_demangle10UUIDOfExprE
+N12_GLOBAL__N_116itanium_demangle27ExpandedSpecialSubstitutionE
+N12_GLOBAL__N_116itanium_demangle12CtorDtorNameE
+N12_GLOBAL__N_116itanium_demangle10AbiTagAttrE
+N12_GLOBAL__N_116itanium_demangle21StructuredBindingNameE
+N12_GLOBAL__N_116itanium_demangle9LocalNameE
+N12_GLOBAL__N_116itanium_demangle19SpecialSubstitutionE
+N12_GLOBAL__N_116itanium_demangle13ParameterPackE
+N12_GLOBAL__N_116itanium_demangle12TemplateArgsE
+N12_GLOBAL__N_116itanium_demangle20NameWithTemplateArgsE
+N12_GLOBAL__N_116itanium_demangle16StdQualifiedNameE
+N12_GLOBAL__N_116itanium_demangle20TemplateArgumentPackE
+N12_GLOBAL__N_116itanium_demangle12EnableIfAttrE
+N12_GLOBAL__N_116itanium_demangle16FunctionEncodingE
+N12_GLOBAL__N_116itanium_demangle9DotSuffixE
+N12_GLOBAL__N_116itanium_demangle12NoexceptSpecE
+N12_GLOBAL__N_116itanium_demangle20DynamicExceptionSpecE
+N12_GLOBAL__N_116itanium_demangle12FunctionTypeE
+N12_GLOBAL__N_116itanium_demangle13ObjCProtoNameE
+N12_GLOBAL__N_116itanium_demangle17VendorExtQualTypeE
+N12_GLOBAL__N_116itanium_demangle8QualTypeE
+N12_GLOBAL__N_116itanium_demangle15PixelVectorTypeE
+N12_GLOBAL__N_116itanium_demangle10VectorTypeE
+N12_GLOBAL__N_116itanium_demangle9ArrayTypeE
+N12_GLOBAL__N_116itanium_demangle19PointerToMemberTypeE
+N12_GLOBAL__N_116itanium_demangle22ElaboratedTypeSpefTypeE
+N12_GLOBAL__N_116itanium_demangle11PointerTypeE
+N12_GLOBAL__N_116itanium_demangle13ReferenceTypeE
+N12_GLOBAL__N_116itanium_demangle20PostfixQualifiedTypeE
+LLLL6
+N10__cxxabiv116__shim_type_infoE
+N10__cxxabiv117__class_type_infoE
+N10__cxxabiv120__si_class_type_infoE
+St9exception
+St13bad_exception
+St9type_info
+xxxx 6:
+;	FQ8
+zPLR
+T [C
+R+ih8k
+J+i(8
+5P9h
+R+ih8k
+J+i(8
+jh8J
+V@9(
+jh8J
+ n!i
+yS9h
+R+ih8k
+J+i(8
+Z@9(
+jh8J
+9U9h
+R+ih8k
+J+i(8
+qV9h
+R+ih8k
+J+i(8
+jh8J
+R@9(
+jh8J
+R+ih8k
+J+i(8
+R+ih8k
+J+i(8
+qY9h
+R+ih8k
+J+i(8
+-Z9h
+R+ih8k
+J+i(8
+R+ih8k
+J+i(8
+Th:@
+@9?i
+@9?}
+@9?i
+@9?}
+TI	@9?
+@9?}
+TI!@9?
+TI%@9?
+TI)@9?
+TI-@9?
+TI1@9?
+h(8t
+@9_Q
+myjx
+9hnA
+TkNA
+T*	@9_
+T*!@9_
+T*%@9_}
+T*)@9_
+T*-@9_
+T*1@9_%
+@9?I
+Rku,
+rk))
+rkm5
+rk5<
+@9?}
+h"L9H-
+4h&@
+Lyixk	
+&@9	
+rk-0
+rkU!
+rkI 
+rk%-
+@9?}
+@9?}
+h"L9h
+4h&@
+@9_}
+@9?}
+@9?1
+TH	@9
+@9_=
+@9_I
+@9_1
+@9_5
+lkj8k	
+@9_}
+RJe6
+r	h(
+@9?M
+ik8)	
+@9?%
+6hNA
+<hVA
+J%@9_
+@9_Q
+.	@9
+h&L9
+9hnA
+TwjA
+TJyi
+TTyu
+@9?}
+@9?Q
+	!@9?
+@9_%
+.@9U
+9i"@
+@9_	
+@9_U
+R	h(xh
+myjx
+T(	@9
+@9?}
+myjx
+myjx
+myjx
+myjx
+myjx
+myjx
+T(	@9
+T(!@9
+T(%@9
+T()@9
+T(	@9
+T(!@9
+T(%@9
+T()@9
+u"L9(	
+@9_}
+Tk*A
+@9_1
+T		@9?
+T		@9?i
+T		@9?
+	@9K
+!@9K
+%@9K
+)@9K
+-@9K
+1@9K
+5@9K
+9@9K
+=@9K
+A@9K
+E@9K
+jj8l
+	@9K
+!@9K
+%@9K
+		@9?
+@9?Y
+@9?-
+@9_1
+@9?Y
+@9?-
+mii8
+@9_9
+@9_M
+@9_Y
+@9_=
+@9_M
+@9_%
+@9_1
+@9_I
+@9_1
+@9_5
+@9?M
+	@9_9
+@9?a
+@9_U
+@9_U
+@9_U
+R	h(8h
+R	h(8h
+R	h(8h
+0@9i
+#@9)
+ocx 
+i*8J
+np(aN
+(aNB4
+nc(!
+*!NP*a
+OP(aN
+(aNc
+*!Nc
+9Hi)8c
+R	h(xh
+R	h(xh
+@9?Q
+@9?Q
+@9?Q
+Tt"C
+@9?Q
+R	h(8h
+R	h(xH
+R	h(8
+h&@9
+R	h(8h
+h&@9
+R	h(8h
+R	h(8h
+R	h(8h
+R	h(8h
+R	h(8h
+R	h(xh
+	 @9?
+R	h(8h
+R	h(8h
+R	h(xh
+R	h(8
+R	h(8
+R	h(8
+R	h(8h
+R	h(8
+R	h(8h
+r	h(
+R	h(8h
+R	h(8
+R	h(8h
+R	h(8
+r	h(
+R	h(8
+R	h(8
+o7`C) 
+R	h(8h
+R	h(8h
+R	h(xh
+R	h(xh
+R	h(8i
+R	h(8h
+R	h(8h
+R	h(8h
+R	h(8h
+R	h(xh
+R	h(8h
+R	h(8h
+R	h(8h
+R	h(8h
+R	h(xh
+R	h(8h
+	`@9(
+R	h(xh
+R	h(xh
+myjx
+Lyixk	
+Lyixk	
+Lyixk	
+rki1
+Lyixk	
+Lyixk	
+rk}(
+@9?=
+rke9
+Lyixk	
+Lyixk	
+Lyixk	
+Rkm#
+@9?I
+rk}2
+rkA+
+w&L9
+v"L9h
+rkA-
+rki-
+rk96
+R	h(8h
+R	h(xh
+R	h(8h
+R	h(xh
+R	h(8h
+R	h(8
+R	h(8
+R	h(8
+R	h(8
+R	h(8
+R	h(8
+R	h(8
+R	h(8h
+R	h(8h
+R	h(xh
+R	h(8
+R	h(8h
+R	h(8h
+R	h(8h
+R	h(8h
+R	h(8h
+R	h(8h
+R	h(8h
+R	h(8h
++ih8J	
+R	h(8h
+R	h(8h
+R	h(8
+R	h(8
+R	h(xh
++ih8J	
+R	h(8h
+R	h(8h
+R	h(8h
+R	h(8
+R	h(8h
+R	h(8h
+R	h(8h
+R	h(xH
+R	h(xh
+R	h(8h
+@9_Y
+@9_-
+@9_=
+@9?e
+@9?I
+@9?=
+@9?U
+@9?Y
+"@9_
+@9?Q
+@9?Q
+@9?Q
+R	h(8h
+R	h(8
+R	h(8h
+R	h(8h
+R	h(8h
+R	h(xH
+R	h(8
+R	h(8h
+R	h(8h
+R	h(8h
+R	h(8h
+R	h(8h
+_8?u
+R	h(8h
+R	h(8h
+R	h(8h
+(@9H
+(@9H
+R	h(8h
+R	h(8
+(!@9
+T(%A
+R	h(8h
+(@9H
+R	h(8h
+(!@9
+T(%A
+(@9H
+R	h(8
+*@9(
+*@9h
+.@9(
+p@9h	
+*@9h
+.@9(
+?77}@
+*kz8K
+4izv
+*kx8K
+4I{|
+Mih8
+H%@x,
+yh*(
+@yn	
+T(<@
+T(<@
+q 	Az@	Az`
+ThF@
+h6A9
+4h2A9i
+Th6@
+Th2@
+G)t:
+Th2@
+Th6@
+Th>@
+ThJ@
+Th>@
+ThJ@
+T {:
+zixJ	
+b@9`
+T.il8
+A8j}
+T.il8
+T.il8
+.im8
+.im8
+A8I}	
+.im8
+A8)}
+)q@9i
+T.il8
+mij8
+Lii8k	
+Lii8k	
+ %@x"
+-ik8
+QOXo
+TAL1
+T@L/
+!jn8
+TPL/
+TIC@
+ik8k
+@9N%
+@9		
+@8if
+@8ib
++ih8J	
+Android (7714059, based on r416183c1) clang version 12.0.8 (https://android.googlesource.com/toolchain/llvm-project c935d99d7cf2016289302412d708641d52d2f7ee)
+Linker: LLD 12.0.8 (/buildbot/src/android/llvm-r416183/out/llvm-project/lld c935d99d7cf2016289302412d708641d52d2f7ee)
+.shstrtab
+.interp
+.note.android.ident
+.note.gnu.build-id
+.dynsym
+.gnu.version
+.gnu.version_r
+.gnu.hash
+.dynstr
+.rela.dyn
+.rela.plt
+.rodata
+.gcc_except_table
+.eh_frame_hdr
+.eh_frame
+.text
+.preinit_array
+.init_array
+.fini_array
+.data.rel.ro
+.dynamic
+.got
+.got.plt
+.data
+.bss
+.comment
