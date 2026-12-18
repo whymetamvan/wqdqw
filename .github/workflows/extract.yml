@@ -1,0 +1,51 @@
+name: Extract APK
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "1_FF-NORMAL_OB56_RIVERMOD_V58.txt"
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Rename .txt to .apk
+        run: cp 1_FF-NORMAL_OB56_RIVERMOD_V58.txt app.apk
+
+      - name: Extract APK (unzip)
+        run: |
+          mkdir extracted
+          unzip -o app.apk -d extracted
+
+      - name: Strings on native libraries
+        run: |
+          mkdir -p out
+          for so in extracted/lib/arm64-v8a/*.so; do
+            name=$(basename "$so" .so)
+            strings -n 4 "$so" > "out/strings-$name.txt"
+          done
+          cat out/strings-*.txt | sort -u > out/strings-all.txt
+
+      - name: Decompile with jadx
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Run jadx
+        run: |
+          wget -q https://github.com/skylot/jadx/releases/download/v1.5.0/jadx-1.5.0.zip
+          unzip -q jadx-1.5.0.zip -d jadx
+          ./jadx/bin/jadx -d out/java app.apk || true
+
+      - name: Upload results
+        uses: actions/upload-artifact@v4
+        with:
+          name: extracted
+          path: |
+            extracted/
+            out/
